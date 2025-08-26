@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Fascinate&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+
+}
+
+.container{
+  width: 100%;
+  max-width: 570px;
+  position: relative;
+  padding: 20px;
+  
+}
+
+.app{
+  width: 100%;
+  /* height: 100vh; */
+
+  display: flex;
+  flex-direction: column;
+
+}
+
+.Header{
+  width: 100%;
+  height: 70px;  
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+
+
+}
+
+.header-content{
+  width: 100%;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+nav{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.logo , .logo span{
+    font-family: "Fascinate", system-ui;
+        font-weight: 400;
+        font-size: 25px;
+        color: #434242;
+}
+.logo span{
+  color: blue;
+}
+.Hero-text{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  height: 100%;
+}
+
+.hero-content{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+
+.welcome-sec{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+align-items: center;
+gap: 150px;
+
+}
+
+.img img{
+  width: 100%;
+  height: 100%;
+}
+
+
+.text-buttom h2{
+  font-weight: 400;
+  font-size: 18px;
+  color: #666;
+}
+
+.text-buttom h2 span{
+  font-weight: 400;
+  font-size: 18px;
+  color: blue;
+}
+
+.hero-content p{
+  font-size: 18px;
+  color: #666;
+}
+
+.todo-sec{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  
+
+}
+
+.action{
+  width: 100%;
+  display: flex;
+  height: 40px;
+  gap:10px;
+  justify-content: space-between;
+}
+.action input{
+  border:2px solid #eee;
+  border-radius: 8px;
+  padding-left: 10px;
+  font-size: 15px;
+  width: 80%;
+  outline: none;
+}
+
+.action button{
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  width: 20%;
+  background-color: blue;
+  transition: .3s ease;
+}
+
+.action button:hover{
+    background-color: rgb(46, 46, 240);
+}
+
+.todos{
+  display: flex;  
+  margin-top: 30px;
+  width: 100%;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+
+.todos .task{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center ;
+  padding: 0 30px;
+  height: 65px;
+  background-color: #F6F6F6;
+  border-radius: 18px;
+
+
+}
+
+.todos .task .close{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid red;
+  color: red;
+  cursor: pointer;
+  padding: 5px 9px;
+}
+
+.counter{
+  margin-top: 20px;
+  padding-left: 15px;
+  width: 100%;
+  color: #666;
+  padding-bottom: 100px;
+}
+.counter .count{
+  color: black;
+  font-weight: 800;
+}
+
+.add-button-mobile-parent {
+  display: none;
+  justify-content: center;
+  position: fixed; 
+  bottom: 10px;    
+  left: 0;        
+  width: 100%;   
+  padding: 0 10px;  
+}
+
+.add-button-mobile {
+  width: 100%;
+  max-width: 400px;   
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  height: 50px;
+  background-color: blue;
+  transition: .3s ease;
+}
+
+.add-button-mobile:hover{
+    background-color: rgb(46, 46, 240);
+}
+@media (max-width:520px){
+.add-button-mobile-parent{
+  display: flex;
+}
+
+.action button{
+  display: none;
+}
+
+.action input{
+
+  width: 100%;
+
+}
+}
